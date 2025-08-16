@@ -1,0 +1,17 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+cmd = "go build -o ./tmp/main ."
+bin = "./tmp/main"
+include_ext = ["go", "html", "tpl"]
+exclude_dir = ["tmp", "vendor"]
+include_dir = ["handlers", "models", "routes"]
+
+[misc]
+force_polling = true
+poll_interval = 1500
+
+[log]
+time = true
+verbose = true
